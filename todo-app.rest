@@ -1,0 +1,32 @@
+### GET / 
+GET http://localhost:3000 
+
+### POST /
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username": "chi@gmail.com",
+    "password":"12341234"
+}
+###
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username": "chi@gmail.com",
+    "password":"12341234"
+}
+
+### GET /TODOS 
+GET http://localhost:3000/todos
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzcyMDM2MzU0LCJleHAiOjE3NzIxMjI3NTR9.fvehx1SjdYnfFctHxQwm7_d-wS_OVZ5JbXAGPtREn2Y
+
+### add a new todo
+POST http://localhost:3000/todos
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzcyMDM2MzU0LCJleHAiOjE3NzIxMjI3NTR9.fvehx1SjdYnfFctHxQwm7_d-wS_OVZ5JbXAGPtREn2Y
+Content-Type : application/json
+
+{
+    "task" : "task ra9m 2"
+}
